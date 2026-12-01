@@ -483,3 +483,7 @@ $RECYCLE.BIN/
 
 # Local reference notes, not published
 procedure-anyps5-windows.md
+
+# Claude Code: commit skills only
+.claude/*
+!.claude/skills/
