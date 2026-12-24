@@ -64,15 +64,15 @@ public sealed class ProfileLoaderTests
         var profile = ProfileLoader.LoadEmbedded();
 
         Assert.Equal(
-            new Uri("https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/relinker-v0.1.5.exe"),
+            new Uri("https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/relinker-v0.1.6.exe"),
             profile.AssetUrl(ProfileAssetKeys.Relinker));
         Assert.Equal(
-            new Uri("https://github.com/boykopovar/AnyPS5/releases/download/v0.1.5/prx-windows-v0.1.5.zip"),
+            new Uri("https://github.com/boykopovar/AnyPS5/releases/download/v0.1.6/prx-windows-v0.1.6.zip"),
             profile.AssetUrl(ProfileAssetKeys.Libs));
-        Assert.Equal(new Uri("https://github.com/boykopovar/AnyPS5/archive/refs/tags/v0.1.5.zip"), profile.AssetUrl(ProfileAssetKeys.Scripts));
+        Assert.Equal(new Uri("https://github.com/boykopovar/AnyPS5/archive/refs/tags/v0.1.6.zip"), profile.AssetUrl(ProfileAssetKeys.Scripts));
         Assert.Equal(["tools/", "core/libs/prx/"], profile.Asset(ProfileAssetKeys.Scripts).Include!);
-        Assert.Contains("62bd7dd61e2b8a7a59262c4c145edff549bae5b9", profile.AssetUrl(ProfileAssetKeys.UnwrapScript).AbsolutePath, StringComparison.Ordinal);
-        Assert.Equal("v0.1.5", profile.Source.Version);
+        Assert.Contains("4cffbeaac33ad978a3fef26829c473a40d9e4ad5", profile.AssetUrl(ProfileAssetKeys.UnwrapScript).AbsolutePath, StringComparison.Ordinal);
+        Assert.Equal("v0.1.6", profile.Source.Version);
     }
 
     [Fact]
@@ -130,7 +130,7 @@ public sealed class ProfileLoaderTests
     {
         var profile = ProfileLoader.LoadEmbedded();
 
-        Assert.Equal(new DateTimeOffset(2026, 11, 11, 15, 1, 1, TimeSpan.Zero), profile.Source.PublishedAt);
+        Assert.Equal(new DateTimeOffset(2026, 12, 12, 11, 24, 37, TimeSpan.Zero), profile.Source.PublishedAt);
     }
 
     [Fact]
@@ -368,10 +368,10 @@ public sealed class ProfileLoaderTests
 
         Assert.Equal(ProfileOs.Linux, profile.Os);
         Assert.True(profile.Validated);
-        Assert.Equal("relinker-v0.1.5", profile.Asset(ProfileAssetKeys.Relinker).Name);
-        Assert.Equal("6501ce4f4f28b26ebeebd34b79b84dbcd10a0ffdf331d21a766006d49e2e2bd1", profile.Asset(ProfileAssetKeys.Relinker).Sha256);
-        Assert.Equal("prx-linux-v0.1.5.zip", profile.Asset(ProfileAssetKeys.Libs).Name);
-        Assert.Equal("162272f6bcc134343e38390529e3e6ccd060be9870ba99a12c48ee02602fdfba", profile.Asset(ProfileAssetKeys.Libs).Sha256);
+        Assert.Equal("relinker-v0.1.6", profile.Asset(ProfileAssetKeys.Relinker).Name);
+        Assert.Equal("9b5d70dd79bd8fb918a4c640adc63c84cb7469c0df63dceee2bf280ab208163d", profile.Asset(ProfileAssetKeys.Relinker).Sha256);
+        Assert.Equal("prx-linux-v0.1.6.zip", profile.Asset(ProfileAssetKeys.Libs).Name);
+        Assert.Equal("70b9aeb3e684cff8cf56909214974fcf053f6d60324a76473b45bc62aabe2b7c", profile.Asset(ProfileAssetKeys.Libs).Sha256);
         Assert.Empty(profile.Tools);
         Assert.Equal(["--registry"], profile.Relinker.Args);
         Assert.Equal("--to-intel", profile.Relinker.IntelArg);
