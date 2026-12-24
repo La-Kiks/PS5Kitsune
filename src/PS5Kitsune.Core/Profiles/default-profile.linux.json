@@ -5,8 +5,8 @@
   "validated": true,
   "source": {
     "kind": "release",
-    "tag": "v0.1.5",
-    "publishedAt": "2026-11-11T15:01:01Z"
+    "tag": "v0.1.6",
+    "publishedAt": "2026-12-12T11:24:37Z"
   },
   "build": {
     "repository": "https://github.com/boykopovar/AnyPS5.git",
@@ -14,24 +14,24 @@
   },
   "assets": {
     "relinker": {
-      "name": "relinker-v0.1.5",
-      "sha256": "6501ce4f4f28b26ebeebd34b79b84dbcd10a0ffdf331d21a766006d49e2e2bd1"
+      "name": "relinker-v0.1.6",
+      "sha256": "9b5d70dd79bd8fb918a4c640adc63c84cb7469c0df63dceee2bf280ab208163d"
     },
     "libs": {
-      "name": "prx-linux-v0.1.5.zip",
-      "sha256": "162272f6bcc134343e38390529e3e6ccd060be9870ba99a12c48ee02602fdfba"
+      "name": "prx-linux-v0.1.6.zip",
+      "sha256": "70b9aeb3e684cff8cf56909214974fcf053f6d60324a76473b45bc62aabe2b7c"
     },
     "scripts": {
-      "url": "https://github.com/boykopovar/AnyPS5/archive/refs/tags/v0.1.5.zip",
-      "sha256": "f5ba3989167b94b0dbafaebb7761acca6f3ee597b66f39430d580f5704cfaace",
+      "url": "https://github.com/boykopovar/AnyPS5/archive/refs/tags/v0.1.6.zip",
+      "sha256": "8cea5424c0e8ae4f84e9621a4650840dc480453dbe754cc111dd03da9d89aa6d",
       "include": [
         "tools/",
         "core/libs/prx/"
       ]
     },
     "unwrapScript": {
-      "url": "https://raw.githubusercontent.com/boykopovar/AnyPS5/62bd7dd61e2b8a7a59262c4c145edff549bae5b9/tools/unwrap_self.py",
-      "sha256": "832aea1e9b4cf4780d5793c1c649299727b464d3940e28813f2410ce95531b69"
+      "url": "https://raw.githubusercontent.com/boykopovar/AnyPS5/4cffbeaac33ad978a3fef26829c473a40d9e4ad5/tools/unwrap_self.py",
+      "sha256": "b12266dcd1907ab2e4b441ffa0a231d64045c8a7ce0bb2b5e0c61d46819420d5"
     }
   },
   "fonts": [
