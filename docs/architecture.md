@@ -112,7 +112,7 @@ A profile is a JSON file describing an AnyPS5 version **validated with DOOM** an
   "schemaVersion": 2,
   "id": "doom-validated-2026-11",
   "os": "windows",
-  "source": { "kind": "release", "tag": "v0.1.5" },
+  "source": { "kind": "release", "tag": "v0.1.6" },
   "build": {
     "repository": "https://github.com/boykopovar/AnyPS5.git",
     "commit": "3fd1cc393b8512c2e989860053f30dee5a8cd1aa"
@@ -301,7 +301,7 @@ V3 shows the games registered by V2 and launches them correctly, that is, from t
 | CPU rendering (Lavapipe) | `lavapipe` | `VK_DRIVER_FILES` = Mesa's `lvp_icd.x86_64.json` manifest + `ANYPS5_GPU=llvmpipe` | On for a new game when Vulkan works but no GPU has `shaderInt64` and `bufferDeviceAddress`, off otherwise. It overrides the GPU and Disable Dozen |
 | Game language | `language` | `ANYPS5_LANGUAGE` | Default 1 (English, US); list of the 31 languages from the docs (0 to 30) |
 | Vertical sync | `presentMode` | `ANYPS5_PRESENT_MODE` | On (`fifo`, default), Latest frame (`fifo_latest_ready`), Mailbox (`mailbox`), Off, may tear (`immediate`) |
-| Resolution | `resolution` | `APS5_OUTPUT_RESOLUTION` (`1920x1080` or `3840x2160`) | Match the display (`null`, default: AnyPS5 uses the mode of the display the window is on), 1080p (`1080p`), 4K (`2160p`). AnyPS5 v0.1.5 still has only these two modes |
+| Resolution | `resolution` | `APS5_OUTPUT_RESOLUTION` (`1920x1080` or `3840x2160`) | Match the display (`null`, default: AnyPS5 uses the mode of the display the window is on), 1080p (`1080p`), 4K (`2160p`). AnyPS5 v0.1.6 still has only these two modes |
 | Disable Dozen | `disableDozen` | `VK_LOADER_DRIVERS_DISABLE='*dzn*'` | Shown when Dozen and another driver are found, or the probe only worked without Dozen |
 | Performance overlay | `overlay`, `overlayPosition` | `ANYPS5_OVERLAY=1` (+ `ANYPS5_OVERLAY_POS`) | Otherwise F10 in game. Position: `tl` (default), `tr`, `bl`, `br` |
 | Advanced: PlayGo chunks | `playGoUnlistedChunks` | `APS5_PLAYGO_UNLISTED_CHUNKS` | `installed`, `absent` or empty (`null`) |
@@ -490,7 +490,7 @@ The main risk is how fast AnyPS5 evolves: the repository merges several pull req
 
 | Point | Finding |
 | --- | --- |
-| Latest release | `v0.1.5` of 2026-11-11 (tag commit `62bd7dd`; the build mode stays on `7fcab08`, the v0.1.4 tag commit); Windows libs weigh ~110 MB, Linux libs ~116 MB |
+| Latest release | `v0.1.6` of 2026-12-12 (tag commit `4cffbea`; the build mode stays on `7fcab08`, the v0.1.4 tag commit); Windows libs weigh ~123 MB, Linux libs ~127 MB |
 | Release asset names | `relinker-<tag>.exe`, `prx-windows-<tag>.zip` (content under `libs/`), plus `USAGE.md` and `INPUT_MAPPING.md` |
 | Release asset hashes | `digest` field (`sha256:…`) present in the GitHub API |
 | Relinker path after a full build | `build\core\relinker\relinker.exe` (`tools/package_release.py`) |
